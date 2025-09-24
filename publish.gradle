@@ -44,7 +44,6 @@ def getArtifactDescription() {
 }
 
 if (System.getenv('SDK_UPDATE') == "1") {
-    apply plugin: 'com.jfrog.bintray'
     apply plugin: 'maven-publish'
     apply plugin: 'maven'
     apply plugin: 'signing'

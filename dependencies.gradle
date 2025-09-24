@@ -68,7 +68,6 @@ ext.testLibraries = [
 ext.sdkGradlePlugins = [
         android                         : "com.android.tools.build:gradle:$sdkVersions.androidGradlePlugin",
         kotlinGradle                    : "org.jetbrains.kotlin:kotlin-gradle-plugin:$sdkVersions.kotlin",
-        bintryRelease                   : "com.jfrog.bintray.gradle:gradle-bintray-plugin:1.8.5",
 ]
 
 ext.sdkPublish = [
