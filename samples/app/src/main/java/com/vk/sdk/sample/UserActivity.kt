@@ -166,7 +166,7 @@ class UserActivity: Activity() {
     }
 
     private fun createOnClickListener(userId: Long) = View.OnClickListener {
-        VK.urlResolver.open(it.context, "https://vk.com/id$userId")
+        VK.urlResolver.open(it.context, "https://vk.ru/id$userId")
     }
 
     inner class FriendsAdapter: RecyclerView.Adapter<RecyclerView.ViewHolder>() {
